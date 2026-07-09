@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4k0249/kf/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 西夏書事清吳廣成著目録凡例卷一卷二卷三卷四卷五卷六卷七卷八卷九卷十卷十一卷十二卷十三卷十四卷十五卷十六卷十七卷十八卷十九卷二十卷二十一卷二十二卷二十三卷二十四卷二十五卷二十六卷二十七卷二十八卷二十九卷三十卷三十一卷三十二卷三十三卷三十四卷三十五卷三十六卷三十七卷三十八卷三十九卷四十卷四十一卷四十二
+  hash: sha256:477d02bf4607944ffcf12662c29c28d3944bfedfc29a25317d2a0bf72312d0e0
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR4k0249_kf_000-h.1}
+metadata:
+  title: 西夏書事
+  edition:
+    short: kf
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0249.xml
+hash: sha256:02d3838ed517dfbe241d567f2cd65de75b032ae94b94e0d30e1f060a30eaad41
